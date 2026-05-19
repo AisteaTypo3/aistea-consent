@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.0">
+  <file source-language="en" target-language="de" datatype="plaintext" original="messages" date="2026-05-19T00:00:00Z">
+    <header/>
+    <body>
+      <trans-unit id="frontend.eyebrow"><source>Privacy</source><target>Datenschutz</target></trans-unit>
+      <trans-unit id="frontend.selectionEyebrow"><source>Your selection</source><target>Ihre Auswahl</target></trans-unit>
+      <trans-unit id="frontend.bannerTitle"><source>Privacy settings</source><target>Datenschutz-Einstellungen</target></trans-unit>
+      <trans-unit id="frontend.bannerText"><source>We use essential technologies and, subject to your consent, optional services for convenience, analytics and external content. You can change your selection at any time.</source><target>Wir verwenden notwendige Technologien sowie, nach Ihrer Einwilligung, optionale Dienste fuer Komfort, Statistik und externe Inhalte. Ihre Auswahl koennen Sie jederzeit anpassen.</target></trans-unit>
+      <trans-unit id="frontend.detailText"><source>Choose which optional services may be loaded. Technically required functions remain active at all times.</source><target>Legen Sie hier fest, welche optionalen Dienste geladen werden duerfen. Technisch erforderliche Funktionen bleiben stets aktiv.</target></trans-unit>
+      <trans-unit id="frontend.privacyLink"><source>Privacy policy</source><target>Datenschutzhinweise</target></trans-unit>
+      <trans-unit id="frontend.imprintLink"><source>Legal notice</source><target>Impressum</target></trans-unit>
+      <trans-unit id="frontend.acceptAll"><source>Accept all</source><target>Alle akzeptieren</target></trans-unit>
+      <trans-unit id="frontend.rejectAll"><source>Only required</source><target>Nur erforderliche</target></trans-unit>
+      <trans-unit id="frontend.openPreferences"><source>Adjust selection</source><target>Auswahl anpassen</target></trans-unit>
+      <trans-unit id="frontend.saveSelection"><source>Save selection</source><target>Auswahl speichern</target></trans-unit>
+      <trans-unit id="frontend.closeLabel"><source>Close privacy settings</source><target>Datenschutz-Einstellungen schliessen</target></trans-unit>
+      <trans-unit id="frontend.reopenButton"><source>Privacy</source><target>Datenschutz</target></trans-unit>
+      <trans-unit id="frontend.alwaysActive"><source>Always active</source><target>Immer aktiv</target></trans-unit>
+      <trans-unit id="frontend.optional"><source>Optional</source><target>Optional</target></trans-unit>
+      <trans-unit id="frontend.requiredDescription"><source>Required for the secure and technical operation of the website.</source><target>Erforderlich fuer den sicheren und technischen Betrieb der Website.</target></trans-unit>
+      <trans-unit id="frontend.optionalDescription"><source>May help improve convenience, analytics or external content.</source><target>Kann zur Verbesserung von Komfort, Auswertung oder externen Inhalten beitragen.</target></trans-unit>
+      <trans-unit id="frontend.placeholderLabel"><source>External media</source><target>Externe Medien</target></trans-unit>
+      <trans-unit id="frontend.placeholderButton"><source>Open privacy settings</source><target>Datenschutz-Einstellungen oeffnen</target></trans-unit>
+      <trans-unit id="frontend.placeholderText"><source>Please enable external media cookies to view %s.</source><target>Bitte aktivieren Sie externe Medien, um %s anzuzeigen.</target></trans-unit>
+      <trans-unit id="category.necessary"><source>Necessary</source><target>Notwendig</target></trans-unit>
+      <trans-unit id="category.functional"><source>Functional</source><target>Komfort</target></trans-unit>
+      <trans-unit id="category.analytics"><source>Analytics</source><target>Statistik</target></trans-unit>
+      <trans-unit id="category.externalMedia"><source>External media</source><target>Externe Medien</target></trans-unit>
+      <trans-unit id="category.marketing"><source>Marketing</source><target>Marketing</target></trans-unit>
+      <trans-unit id="preset.youtube.title"><source>YouTube</source><target>YouTube</target></trans-unit>
+      <trans-unit id="preset.youtube.description"><source>Embeds videos hosted by YouTube.</source><target>Bindet Videos ein, die bei YouTube gehostet werden.</target></trans-unit>
+      <trans-unit id="preset.vimeo.title"><source>Vimeo</source><target>Vimeo</target></trans-unit>
+      <trans-unit id="preset.vimeo.description"><source>Embeds videos hosted by Vimeo.</source><target>Bindet Videos ein, die bei Vimeo gehostet werden.</target></trans-unit>
+      <trans-unit id="preset.google_maps.title"><source>Google Maps</source><target>Google Maps</target></trans-unit>
+      <trans-unit id="preset.google_maps.description"><source>Loads interactive maps from Google Maps.</source><target>Laedt interaktive Karten von Google Maps.</target></trans-unit>
+      <trans-unit id="preset.matomo.title"><source>Matomo</source><target>Matomo</target></trans-unit>
+      <trans-unit id="preset.matomo.description"><source>Measures website usage with Matomo analytics.</source><target>Misst die Nutzung der Website mit Matomo Analytics.</target></trans-unit>
+      <trans-unit id="preset.ga4.title"><source>Google Analytics 4</source><target>Google Analytics 4</target></trans-unit>
+      <trans-unit id="preset.ga4.description"><source>Measures website usage with Google Analytics 4.</source><target>Misst die Nutzung der Website mit Google Analytics 4.</target></trans-unit>
+      <trans-unit id="preset.gtm.title"><source>Google Tag Manager</source><target>Google Tag Manager</target></trans-unit>
+      <trans-unit id="preset.gtm.description"><source>Loads marketing and analytics tags via Google Tag Manager.</source><target>Laedt Marketing- und Analyse-Tags ueber den Google Tag Manager.</target></trans-unit>
+      <trans-unit id="preset.recaptcha.title"><source>reCAPTCHA</source><target>reCAPTCHA</target></trans-unit>
+      <trans-unit id="preset.recaptcha.description"><source>Protects forms against automated abuse using Google reCAPTCHA.</source><target>Schuetzt Formulare mit Google reCAPTCHA vor automatisiertem Missbrauch.</target></trans-unit>
+      <trans-unit id="preset.friendly_captcha.title"><source>Friendly Captcha</source><target>Friendly Captcha</target></trans-unit>
+      <trans-unit id="preset.friendly_captcha.description"><source>Protects forms against abuse with a privacy-friendly captcha service.</source><target>Schuetzt Formulare mit einem datenschutzfreundlichen Captcha-Dienst vor Missbrauch.</target></trans-unit>
+      <trans-unit id="preset.spotify.title"><source>Spotify</source><target>Spotify</target></trans-unit>
+      <trans-unit id="preset.spotify.description"><source>Embeds music and podcast players from Spotify.</source><target>Bindet Musik- und Podcast-Player von Spotify ein.</target></trans-unit>
+      <trans-unit id="preset.soundcloud.title"><source>SoundCloud</source><target>SoundCloud</target></trans-unit>
+      <trans-unit id="preset.soundcloud.description"><source>Embeds audio players hosted by SoundCloud.</source><target>Bindet Audio-Player ein, die bei SoundCloud gehostet werden.</target></trans-unit>
+      <trans-unit id="preset.calendly.title"><source>Calendly</source><target>Calendly</target></trans-unit>
+      <trans-unit id="preset.calendly.description"><source>Loads booking widgets and scheduling flows from Calendly.</source><target>Laedt Buchungs-Widgets und Terminprozesse von Calendly.</target></trans-unit>
+      <trans-unit id="preset.hubspot.title"><source>HubSpot</source><target>HubSpot</target></trans-unit>
+      <trans-unit id="preset.hubspot.description"><source>Loads forms, tracking and marketing automation from HubSpot.</source><target>Laedt Formulare, Tracking und Marketing-Automation von HubSpot.</target></trans-unit>
+      <trans-unit id="preset.hotjar.title"><source>Hotjar</source><target>Hotjar</target></trans-unit>
+      <trans-unit id="preset.hotjar.description"><source>Analyzes user behavior and feedback with Hotjar.</source><target>Analysiert Nutzerverhalten und Feedback mit Hotjar.</target></trans-unit>
+      <trans-unit id="preset.meta_pixel.title"><source>Meta Pixel</source><target>Meta Pixel</target></trans-unit>
+      <trans-unit id="preset.meta_pixel.description"><source>Measures campaign performance and conversions with Meta Pixel.</source><target>Misst Kampagnenleistung und Conversions mit dem Meta Pixel.</target></trans-unit>
+      <trans-unit id="preset.linkedin_insight.title"><source>LinkedIn Insight Tag</source><target>LinkedIn Insight Tag</target></trans-unit>
+      <trans-unit id="preset.linkedin_insight.description"><source>Measures conversions and audiences with the LinkedIn Insight Tag.</source><target>Misst Conversions und Zielgruppen mit dem LinkedIn Insight Tag.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

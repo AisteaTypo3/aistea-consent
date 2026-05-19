@@ -1,0 +1,4 @@
+mod.web_list {
+    table.tx_aisteaconsent_domain_model_settings.hideTable = 0
+    table.tx_aisteaconsent_domain_model_serviceactivation.hideTable = 1
+}

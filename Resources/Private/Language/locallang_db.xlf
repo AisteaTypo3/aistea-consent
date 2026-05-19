@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.0">
+  <file source-language="en" datatype="plaintext" original="messages" date="2026-05-17T00:00:00Z">
+    <header/>
+    <body>
+      <trans-unit id="settings"><source>Consent Settings</source></trans-unit>
+      <trans-unit id="serviceActivation"><source>Consent Service Activation</source></trans-unit>
+      <trans-unit id="tabs.general"><source>General</source></trans-unit>
+      <trans-unit id="tabs.banner"><source>Banner</source></trans-unit>
+      <trans-unit id="tabs.services"><source>Services</source></trans-unit>
+      <trans-unit id="tabs.options"><source>Options</source></trans-unit>
+      <trans-unit id="tabs.advanced"><source>Advanced</source></trans-unit>
+      <trans-unit id="tabs.content"><source>Content</source></trans-unit>
+      <trans-unit id="field.title"><source>Title</source></trans-unit>
+      <trans-unit id="field.title.description"><source>Internal name for this consent configuration.</source></trans-unit>
+      <trans-unit id="field.siteIdentifier"><source>Site</source></trans-unit>
+      <trans-unit id="field.siteIdentifier.description"><source>Choose the TYPO3 site this consent configuration belongs to.</source></trans-unit>
+      <trans-unit id="field.isEnabled"><source>Enabled</source></trans-unit>
+      <trans-unit id="field.isEnabled.description"><source>Globally enables the consent interface for this site.</source></trans-unit>
+      <trans-unit id="field.serviceIsEnabled.description"><source>Enable or disable this service preset for the current site.</source></trans-unit>
+      <trans-unit id="field.bannerTitle"><source>Banner title</source></trans-unit>
+      <trans-unit id="field.bannerTitle.description"><source>Short headline shown in the first consent layer.</source></trans-unit>
+      <trans-unit id="field.bannerText"><source>Banner text</source></trans-unit>
+      <trans-unit id="field.bannerText.description"><source>Compact explanation shown before visitors make a choice.</source></trans-unit>
+      <trans-unit id="field.detailText"><source>Detail text</source></trans-unit>
+      <trans-unit id="field.detailText.description"><source>Longer explanation shown in the preferences layer.</source></trans-unit>
+      <trans-unit id="field.privacyPage"><source>Privacy policy page</source></trans-unit>
+      <trans-unit id="field.privacyPage.description"><source>Optional internal page link for the privacy policy.</source></trans-unit>
+      <trans-unit id="field.imprintPage"><source>Imprint page</source></trans-unit>
+      <trans-unit id="field.imprintPage.description"><source>Optional internal page link for the legal notice or imprint.</source></trans-unit>
+      <trans-unit id="field.consentVersion"><source>Consent version</source></trans-unit>
+      <trans-unit id="field.consentVersion.description"><source>Increase this value when existing visitors should be asked again.</source></trans-unit>
+      <trans-unit id="field.showReopenButton"><source>Show reopen button</source></trans-unit>
+      <trans-unit id="field.showReopenButton.description"><source>Show a persistent way for visitors to reopen consent settings.</source></trans-unit>
+      <trans-unit id="field.theme"><source>Theme</source></trans-unit>
+      <trans-unit id="field.theme.description"><source>Visual preset for the frontend consent shell.</source></trans-unit>
+      <trans-unit id="field.theme.system"><source>System</source></trans-unit>
+      <trans-unit id="field.theme.light"><source>Light</source></trans-unit>
+      <trans-unit id="field.theme.dark"><source>Dark</source></trans-unit>
+      <trans-unit id="field.position"><source>Position</source></trans-unit>
+      <trans-unit id="field.position.description"><source>Placement of the banner in the first consent layer.</source></trans-unit>
+      <trans-unit id="field.position.bottom"><source>Bottom</source></trans-unit>
+      <trans-unit id="field.position.bottomLeft"><source>Bottom left</source></trans-unit>
+      <trans-unit id="field.position.bottomRight"><source>Bottom right</source></trans-unit>
+      <trans-unit id="field.position.center"><source>Center</source></trans-unit>
+      <trans-unit id="field.storageMode"><source>Storage mode</source></trans-unit>
+      <trans-unit id="field.storageMode.description"><source>Where the consent state is stored in the browser.</source></trans-unit>
+      <trans-unit id="field.storageMode.cookie"><source>Cookie</source></trans-unit>
+      <trans-unit id="field.storageMode.localStorage"><source>Local storage</source></trans-unit>
+      <trans-unit id="field.storageKey"><source>Storage key</source></trans-unit>
+      <trans-unit id="field.storageKey.description"><source>Name of the browser storage entry for the consent state.</source></trans-unit>
+      <trans-unit id="field.repromptDays"><source>Re-prompt after days</source></trans-unit>
+      <trans-unit id="field.repromptDays.description"><source>Number of days after which visitors may be asked again.</source></trans-unit>
+      <trans-unit id="field.enableLogging"><source>Enable consent logging</source></trans-unit>
+      <trans-unit id="field.enableLogging.description"><source>Allow optional server-side logging of consent choices.</source></trans-unit>
+      <trans-unit id="field.serviceActivations"><source>Active services</source></trans-unit>
+      <trans-unit id="field.serviceActivations.description"><source>Add the services that editors may enable for this site.</source></trans-unit>
+      <trans-unit id="field.presetKey"><source>Service preset</source></trans-unit>
+      <trans-unit id="field.presetKey.description"><source>Select a prepared service template instead of configuring technical details manually.</source></trans-unit>
+      <trans-unit id="field.customTitle"><source>Custom title</source></trans-unit>
+      <trans-unit id="field.customTitle.description"><source>Optional override for the visible service title.</source></trans-unit>
+      <trans-unit id="field.customDescription"><source>Custom description</source></trans-unit>
+      <trans-unit id="field.customDescription.description"><source>Optional override for the default service explanation.</source></trans-unit>
+      <trans-unit id="field.customPrivacyUrl"><source>Custom privacy URL</source></trans-unit>
+      <trans-unit id="field.customPrivacyUrl.description"><source>Optional override for the privacy link of the selected preset.</source></trans-unit>
+      <trans-unit id="field.runtimeIdentifier"><source>Runtime identifier</source></trans-unit>
+      <trans-unit id="field.runtimeIdentifier.description"><source>Technical identifier for script-based presets, for example a Matomo site ID, GA4 measurement ID or GTM container ID.</source></trans-unit>
+      <trans-unit id="field.runtimeUrl"><source>Runtime URL</source></trans-unit>
+      <trans-unit id="field.runtimeUrl.description"><source>Optional technical endpoint or base URL used by script-based presets such as Matomo.</source></trans-unit>
+      <trans-unit id="field.notes"><source>Internal notes</source></trans-unit>
+      <trans-unit id="field.notes.description"><source>Optional notes for administrators or developers.</source></trans-unit>
+      <trans-unit id="field.categoryOverride"><source>Category override</source></trans-unit>
+      <trans-unit id="field.categoryOverride.description"><source>Advanced override for the preset category. Change only when technically required.</source></trans-unit>
+      <trans-unit id="category.necessary"><source>Necessary</source></trans-unit>
+      <trans-unit id="category.functional"><source>Functional</source></trans-unit>
+      <trans-unit id="category.analytics"><source>Analytics</source></trans-unit>
+      <trans-unit id="category.externalMedia"><source>External media</source></trans-unit>
+      <trans-unit id="category.marketing"><source>Marketing</source></trans-unit>
+    </body>
+  </file>
+</xliff>

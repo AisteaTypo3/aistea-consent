@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.0">
+  <file source-language="en" datatype="plaintext" original="messages" date="2026-05-19T00:00:00Z">
+    <header/>
+    <body>
+      <trans-unit id="frontend.eyebrow"><source>Privacy</source></trans-unit>
+      <trans-unit id="frontend.selectionEyebrow"><source>Your selection</source></trans-unit>
+      <trans-unit id="frontend.bannerTitle"><source>Privacy settings</source></trans-unit>
+      <trans-unit id="frontend.bannerText"><source>We use essential technologies and, subject to your consent, optional services for convenience, analytics and external content. You can change your selection at any time.</source></trans-unit>
+      <trans-unit id="frontend.detailText"><source>Choose which optional services may be loaded. Technically required functions remain active at all times.</source></trans-unit>
+      <trans-unit id="frontend.privacyLink"><source>Privacy policy</source></trans-unit>
+      <trans-unit id="frontend.imprintLink"><source>Legal notice</source></trans-unit>
+      <trans-unit id="frontend.acceptAll"><source>Accept all</source></trans-unit>
+      <trans-unit id="frontend.rejectAll"><source>Only required</source></trans-unit>
+      <trans-unit id="frontend.openPreferences"><source>Adjust selection</source></trans-unit>
+      <trans-unit id="frontend.saveSelection"><source>Save selection</source></trans-unit>
+      <trans-unit id="frontend.closeLabel"><source>Close privacy settings</source></trans-unit>
+      <trans-unit id="frontend.reopenButton"><source>Privacy</source></trans-unit>
+      <trans-unit id="frontend.alwaysActive"><source>Always active</source></trans-unit>
+      <trans-unit id="frontend.optional"><source>Optional</source></trans-unit>
+      <trans-unit id="frontend.requiredDescription"><source>Required for the secure and technical operation of the website.</source></trans-unit>
+      <trans-unit id="frontend.optionalDescription"><source>May help improve convenience, analytics or external content.</source></trans-unit>
+      <trans-unit id="frontend.placeholderLabel"><source>External media</source></trans-unit>
+      <trans-unit id="frontend.placeholderButton"><source>Open privacy settings</source></trans-unit>
+      <trans-unit id="frontend.placeholderText"><source>Please enable external media cookies to view %s.</source></trans-unit>
+      <trans-unit id="category.necessary"><source>Necessary</source></trans-unit>
+      <trans-unit id="category.functional"><source>Functional</source></trans-unit>
+      <trans-unit id="category.analytics"><source>Analytics</source></trans-unit>
+      <trans-unit id="category.externalMedia"><source>External media</source></trans-unit>
+      <trans-unit id="category.marketing"><source>Marketing</source></trans-unit>
+      <trans-unit id="preset.youtube.title"><source>YouTube</source></trans-unit>
+      <trans-unit id="preset.youtube.description"><source>Embeds videos hosted by YouTube.</source></trans-unit>
+      <trans-unit id="preset.vimeo.title"><source>Vimeo</source></trans-unit>
+      <trans-unit id="preset.vimeo.description"><source>Embeds videos hosted by Vimeo.</source></trans-unit>
+      <trans-unit id="preset.google_maps.title"><source>Google Maps</source></trans-unit>
+      <trans-unit id="preset.google_maps.description"><source>Loads interactive maps from Google Maps.</source></trans-unit>
+      <trans-unit id="preset.matomo.title"><source>Matomo</source></trans-unit>
+      <trans-unit id="preset.matomo.description"><source>Measures website usage with Matomo analytics.</source></trans-unit>
+      <trans-unit id="preset.ga4.title"><source>Google Analytics 4</source></trans-unit>
+      <trans-unit id="preset.ga4.description"><source>Measures website usage with Google Analytics 4.</source></trans-unit>
+      <trans-unit id="preset.gtm.title"><source>Google Tag Manager</source></trans-unit>
+      <trans-unit id="preset.gtm.description"><source>Loads marketing and analytics tags via Google Tag Manager.</source></trans-unit>
+      <trans-unit id="preset.recaptcha.title"><source>reCAPTCHA</source></trans-unit>
+      <trans-unit id="preset.recaptcha.description"><source>Protects forms against automated abuse using Google reCAPTCHA.</source></trans-unit>
+      <trans-unit id="preset.friendly_captcha.title"><source>Friendly Captcha</source></trans-unit>
+      <trans-unit id="preset.friendly_captcha.description"><source>Protects forms against abuse with a privacy-friendly captcha service.</source></trans-unit>
+      <trans-unit id="preset.spotify.title"><source>Spotify</source></trans-unit>
+      <trans-unit id="preset.spotify.description"><source>Embeds music and podcast players from Spotify.</source></trans-unit>
+      <trans-unit id="preset.soundcloud.title"><source>SoundCloud</source></trans-unit>
+      <trans-unit id="preset.soundcloud.description"><source>Embeds audio players hosted by SoundCloud.</source></trans-unit>
+      <trans-unit id="preset.calendly.title"><source>Calendly</source></trans-unit>
+      <trans-unit id="preset.calendly.description"><source>Loads booking widgets and scheduling flows from Calendly.</source></trans-unit>
+      <trans-unit id="preset.hubspot.title"><source>HubSpot</source></trans-unit>
+      <trans-unit id="preset.hubspot.description"><source>Loads forms, tracking and marketing automation from HubSpot.</source></trans-unit>
+      <trans-unit id="preset.hotjar.title"><source>Hotjar</source></trans-unit>
+      <trans-unit id="preset.hotjar.description"><source>Analyzes user behavior and feedback with Hotjar.</source></trans-unit>
+      <trans-unit id="preset.meta_pixel.title"><source>Meta Pixel</source></trans-unit>
+      <trans-unit id="preset.meta_pixel.description"><source>Measures campaign performance and conversions with Meta Pixel.</source></trans-unit>
+      <trans-unit id="preset.linkedin_insight.title"><source>LinkedIn Insight Tag</source></trans-unit>
+      <trans-unit id="preset.linkedin_insight.description"><source>Measures conversions and audiences with the LinkedIn Insight Tag.</source></trans-unit>
+    </body>
+  </file>
+</xliff>

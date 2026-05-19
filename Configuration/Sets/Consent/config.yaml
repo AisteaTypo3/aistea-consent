@@ -1,0 +1,4 @@
+name: aistea/aistea-consent
+label: Aistea Consent
+dependencies:
+  - aistea/aisteacorp

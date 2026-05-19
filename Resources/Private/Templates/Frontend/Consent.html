@@ -1,0 +1,97 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<div
+    class="ac-consent ac-consent--theme-{settings.theme} ac-consent--position-{settings.position} js-aisteaconsent"
+    data-consent-config="{f:format.json(value: settings)}"
+>
+    <div class="ac-consent__backdrop" data-ac-backdrop hidden></div>
+
+    <section class="ac-consent__banner" data-ac-banner hidden>
+        <div class="ac-consent__banner-copy">
+            <f:if condition="{settings.bannerTitle}">
+                <h2>{settings.bannerTitle}</h2>
+            </f:if>
+            <f:if condition="{settings.bannerText}">
+                <p>{settings.bannerText}</p>
+            </f:if>
+            <div class="ac-consent__links">
+                <f:if condition="{settings.privacyUrl}">
+                    <a href="{settings.privacyUrl}">Privacy</a>
+                </f:if>
+                <f:if condition="{settings.imprintUrl}">
+                    <a href="{settings.imprintUrl}">Imprint</a>
+                </f:if>
+            </div>
+        </div>
+
+        <div class="ac-consent__actions">
+            <button type="button" class="ac-consent__button ac-consent__button--primary" data-ac-action="accept-all">Accept all</button>
+            <button type="button" class="ac-consent__button" data-ac-action="reject-all">Reject all</button>
+            <button type="button" class="ac-consent__button ac-consent__button--ghost" data-ac-action="open-preferences">Settings</button>
+        </div>
+    </section>
+
+    <section class="ac-consent__modal" data-ac-modal hidden>
+        <div class="ac-consent__modal-card" role="dialog" aria-modal="true" aria-labelledby="ac-consent-title">
+            <header class="ac-consent__modal-header">
+                <div>
+                    <h2 id="ac-consent-title">{settings.bannerTitle}</h2>
+                    <f:if condition="{settings.detailText}">
+                        <p>{settings.detailText}</p>
+                    </f:if>
+                </div>
+                <button type="button" class="ac-consent__icon-button" data-ac-action="close-preferences" aria-label="Close consent settings">
+                    <span>&times;</span>
+                </button>
+            </header>
+
+            <div class="ac-consent__category-list">
+                <f:for each="{settings.categories}" as="category">
+                    <article class="ac-consent__category">
+                        <header class="ac-consent__category-header">
+                            <div>
+                                <h3>{category.title}</h3>
+                                <f:if condition="{category.required}">
+                                    <p>Required for the basic operation of the website.</p>
+                                </f:if>
+                            </div>
+                            <label class="ac-consent__toggle">
+                                <input
+                                    type="checkbox"
+                                    data-ac-category="{category.key}"
+                                    checked="{category.required}"
+                                    disabled="{category.required}"
+                                />
+                                <span></span>
+                            </label>
+                        </header>
+
+                        <f:if condition="{category.services}">
+                            <ul class="ac-consent__service-list">
+                                <f:for each="{category.services}" as="service">
+                                    <li>
+                                        <strong>{service.title}</strong>
+                                        <p>{service.description}</p>
+                                        <f:if condition="{service.privacyUrl}">
+                                            <a href="{service.privacyUrl}" target="_blank" rel="noopener">Privacy policy</a>
+                                        </f:if>
+                                    </li>
+                                </f:for>
+                            </ul>
+                        </f:if>
+                    </article>
+                </f:for>
+            </div>
+
+            <footer class="ac-consent__modal-actions">
+                <button type="button" class="ac-consent__button ac-consent__button--ghost" data-ac-action="reject-all">Reject all</button>
+                <button type="button" class="ac-consent__button" data-ac-action="save-preferences">Save selection</button>
+                <button type="button" class="ac-consent__button ac-consent__button--primary" data-ac-action="accept-all">Accept all</button>
+            </footer>
+        </div>
+    </section>
+
+    <f:if condition="{settings.showReopenButton}">
+        <button type="button" class="ac-consent__reopen" data-ac-action="reopen" hidden>Privacy</button>
+    </f:if>
+</div>
+</html>

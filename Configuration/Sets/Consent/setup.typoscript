@@ -1,0 +1,12 @@
+page.includeCSS {
+    aisteaconsent = EXT:aistea_consent/Resources/Public/Css/consent.css
+}
+
+page.includeJSFooter {
+    aisteaconsent = EXT:aistea_consent/Resources/Public/JavaScript/consent.js
+}
+
+lib.aisteaConsent = USER_INT
+lib.aisteaConsent {
+    userFunc = Aistea\AisteaConsent\Frontend\ConsentRenderer->render
+}
